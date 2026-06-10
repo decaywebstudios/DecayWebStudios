@@ -1,4 +1,4 @@
-## Hi there 👋 This is Decay Web Studios
+## Hi there 👋 I'm Decay, Welcome to Decay Web Studios
 
 # Decay Web Studios 🌐
 
@@ -6,9 +6,9 @@ Web design studio focused on building modern, fast, and responsive websites for 
 
 ---
 
-## What Our Studio Does 💻
+## What I Do 💻
 
-We design and build clean, mobile-friendly websites that help businesses improve their online presence and make it easier for customers to find and contact them.
+I design and build clean, mobile-friendly websites that help businesses improve their online presence and make it easier for customers to find and contact them.
 
 - Business websites
 - Landing pages
