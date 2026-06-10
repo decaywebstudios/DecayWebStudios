@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hi there 👋 This is Decay Web Studios
 
-<!--
-**decaywebstudios/DecayWebStudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Decay Web Studios 🌐
 
-Here are some ideas to get you started:
+Web design studio focused on building modern, fast, and responsive websites for businesses and personal brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What Our Studio Does 💻
+
+We design and build clean, mobile-friendly websites that help businesses improve their online presence and make it easier for customers to find and contact them.
+
+- Business websites
+- Landing pages
+- Portfolio sites
+- Simple redesigns for outdated websites
+
+---
+
+<!--## Projects
+
+### Example Project 1
+A modern redesign for a local business website with improved layout, mobile responsiveness, and clearer contact information.
+
+### Example Project 2
+A clean landing page designed to help small businesses present their services in a simple, professional way.
+
+----->
+
+## Skills / Tools 🛠️
+
+- HTML / CSS / JavaScript  
+- Responsive Web Design  
+- GitHub Pages Hosting  
+- Basic UI / UX Design  
+- Figma (design planning)
+
+---
+
+## Contact 🚀
+
+If you're interested in a website or redesign, feel free to reach out:
+
+- Email: decaywebstudios@gmail.com
+- GitHub: https://github.com/decaywebstudios
+
+---
